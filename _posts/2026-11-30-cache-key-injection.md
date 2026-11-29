@@ -5,7 +5,7 @@ categories: ["논문/컨퍼런스"]
 tags: [Web Security]
 ---
 
-**[Cache Key Injection 컨퍼런스 영상](https://www.youtube.com/watch?v=fWajRG0n8ak)**
+**컨퍼런스 영상링크: [Cache Key Injection](https://www.youtube.com/watch?v=fWajRG0n8ak)**
 
 ## 1. Web Cache
 
