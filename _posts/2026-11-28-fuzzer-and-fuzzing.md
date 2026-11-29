@@ -1,7 +1,7 @@
 ---
 title: "보안 개념공부: Fuzzer와 Fuzzing"
 date: 2026-11-28 15:04:00 +0900
-categories: ["BugBounty", "블로그/기술문서"]
+categories: ["버그바운티", "블로그/기술문서"]
 tags: [Fuzzing/Fuzzer, Security]
 ---
 
